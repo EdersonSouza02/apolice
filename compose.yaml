@@ -1,0 +1,15 @@
+services:
+  mysql:
+    image: mysql:latest
+    environment:
+      - MYSQL_ROOT_PASSWORD=root
+      - MYSQL_DATABASE=apolice
+      - MYSQL_USER=apolice
+      - MYSQL_PASSWORD=apolice
+    ports:
+      - '3306:3306'
+  rabbitmq:
+    image: rabbitmq:3-management
+    ports:
+      - '5672:5672'
+      - '15672:15672'
